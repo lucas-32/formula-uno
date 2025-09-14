@@ -1,0 +1,166 @@
+/* ===== Generales ===== */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: grid;
+    grid-template-rows: auto auto 1fr auto; 
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+    font-family: "Nunito", sans-serif;
+}
+
+header, main, footer, nav {
+    grid-column: 1;
+}
+
+/* ===== Tipografía ===== */
+p {
+    font-weight: 200;
+    font-style: italic;
+    font-size: 16px;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Nunito", sans-serif;
+    font-optical-sizing: auto;
+}
+
+h1 {
+    font-weight: bold;
+    text-align: center;
+}
+
+h2 {
+    font-weight: bold;
+    text-align: center;
+}
+
+h3, h4 {
+    font-weight: bold;
+    font-style: italic;
+}
+
+/* ===== Listas y enlaces ===== */
+ul {
+    list-style: none;
+    padding-left: 0;
+    margin: 0;
+}
+
+a {
+    font-weight: bold;
+    text-decoration: none;
+    color: black;
+}
+
+a.active {
+    color: #f80074;
+    font-weight: 900;
+}
+
+/* ===== Navbar / lista de opciones ===== */
+.listas {
+    text-align: center;
+    padding: 10px 0;
+}
+
+.listas a {
+    display: block;      
+    padding: 10px 20px;  
+    color: black;
+}
+
+.listas li {
+    margin: 15px 0; /* espaciado vertical consistente */
+}
+
+/* Navbar background */
+.navbar {
+    background-color: rgb(214, 214, 214);
+}
+
+/* ===== Ajustes específicos para lista de pilotos (vertical y centrada) ===== */
+#pilotosMenu .navbar-nav {
+    flex-direction: column; /* vertical */
+    align-items: center;    /* centrado horizontal */
+}
+
+#pilotosMenu .nav-item {
+    margin: 10px 0;         /* espacio vertical entre pilotos */
+}
+
+#pilotosMenu .nav-link {
+    text-align: center;
+}
+
+/* ===== Header ===== */
+header {
+    grid-row: 1;
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+    justify-items: center;
+    gap: 10px;
+}
+
+/* ===== Main ===== */
+main {
+    grid-row: 3;
+    display: grid;
+    justify-items: center;
+    align-items: start;
+    padding: 20px;
+}
+
+/* ===== Footer ===== */
+footer, .pie {
+    grid-row: 4;
+    display: grid;
+    justify-items: center;
+    padding: 15px;
+    background-color: rgb(214, 214, 214);
+}
+
+.pie h4, .pie span {
+    display: flex;
+    margin: 10px;
+    padding: 0;
+}
+
+/* ===== Imágenes y secciones ===== */
+.imagenes {
+    width: 200px;
+    height: 200px;
+}
+
+.img_circuitos {
+    width: 600px;
+    height: 400px;
+    background-color: rgb(214, 214, 214);
+    border: 3px solid #f80074;
+}
+
+.img_pilotos {
+    width: 400px;
+    background-color: rgb(214, 214, 214);
+    border: 3px solid #f80074;
+}
+
+/* ===== Títulos principales ===== */
+.titulo-principal {
+    text-align: center;
+}
+
+/* ===== Ajustes para responsive ===== */
+@media (max-width: 768px) {
+    .listas li {
+        margin: 10px 0;
+    }
+    .img_circuitos, .img_pilotos {
+        width: 90%;
+        height: auto;
+    }
+}
