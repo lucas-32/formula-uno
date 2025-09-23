@@ -1,0 +1,7 @@
+header {
+    grid-row: 1;
+    display: grid;
+    grid-template-rows: auto auto auto auto;
+    justify-items: center;
+    gap: 10px;
+}

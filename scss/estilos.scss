@@ -1,0 +1,20 @@
+@import "variables";
+@import "reset";
+@import "typography";
+@import "navbar";
+@import "header";
+@import "main";
+@import "footer";
+@import "images";
+
+// Responsivo
+@media (max-width: $tablet) {
+.listas li {
+    margin: 10px 0;
+    }
+
+.img_circuitos, .img_pilotos {
+    width: 90%;
+    height: auto;
+    }
+}

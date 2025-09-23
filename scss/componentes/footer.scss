@@ -1,0 +1,13 @@
+footer, .pie {
+    grid-row: 4;
+    display: grid;
+    justify-items: center;
+    padding: 15px;
+    background-color: $color-fondo;
+
+h4, span {
+    display: flex;
+    margin: 10px;
+    padding: 0;
+    }
+}
