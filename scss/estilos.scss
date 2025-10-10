@@ -18,3 +18,44 @@
     height: auto;
     }
 }
+
+/* ===== Footer Formulario ===== */
+.footer-form {
+    background-color: rgb(214, 214, 214);
+    display: grid;
+    justify-items: center;
+
+h4 {
+    font-weight: bold;
+    color: #f80074;
+}
+
+form {
+    display: grid;
+    gap: 1rem;
+    width: 100%;
+    max-width: 800px;
+}
+
+.form-label {
+    font-weight: bold;
+    color: #333;
+}
+
+.form-control {
+    border-radius: 8px;
+    border: 2px solid #f80074;
+    &:focus {
+    box-shadow: 0 0 8px rgba(248, 0, 116, 0.4);
+    border-color: #f80074;
+    }
+}
+
+.btn {
+    background-color: #f80074;
+    border: none;
+    &:hover {
+    background-color: #c6005b;
+    }
+}
+}
